@@ -165,8 +165,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 
 ## Online Courses
 
-* [High Converting Squeeze Pages](https://www.udemy.com/crank-out-high-converting-squeeze-pages-in-record-time): Crank out high converting squeeze pages in record time.
-* [Landing Page Fundamentals](https://www.udemy.com/crank-out-high-converting-squeeze-pages-in-record-time): Uses proven landing page strategies, psychological principles, and copywriting secrets to increase conversion and profit.
+* [Landing Page and Measurement Exercise](https://digitalscholar.in/blog/digital-marketing-portfolio-freshers/#project-3-build-a-landing-page-and-measurement-plan): A free beginner exercise to draft one offer, choose a conversion event, and review the page on mobile before measuring.
 * [The Perfect Landing Page](https://www.udemy.com/the-perfect-landing-page-boost-your-conversions): A 9-part course with expert marketing advice & steps on how to create landing pages for higher converting campaigns.
 * [Easy Landing Page Design](https://www.udemy.com/the-complete-course-on-building-killer-landing-pages): Learn to design landing pages, publish A/B testing without coding.
 * [New Leads in 48 Hours](https://www.udemy.com/v2-optinsqueeze-page-creation-new-leads-in-48-hours): Step by step help to create a landing page to bring new leads in 48 hours.
