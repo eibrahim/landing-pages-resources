@@ -130,6 +130,8 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Smart Forms](https://www.reachforce.com/marketsmarter): Automate data collection and enrich web forms with high-quality data in real-time.
 * [Users Think](http://usersthink.com): Get user feedback from real people. Learn what works and what doesn't in your landing page.
 
+* [SitePulse GEO Auditor](https://dreamt-deer-waking-fish.github.io/sitepulse-geo-auditor/): Open-source, browser-local landing page GEO (AI search), SEO, JSON-LD, and OpenGraph social card auditor with 1-click fix generator.
+
 ## Blogs
 
 * [Kissmetrics Blog](https://blog.kissmetrics.com): A blog about analytics, marketing, testing, and optimization.
