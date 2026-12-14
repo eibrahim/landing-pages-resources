@@ -148,6 +148,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Neil Patel Blog](https://neilpatel.com): Grow your website traffic.
 * [Copy Blogger](https://www.copyblogger.com): Powerful and effective content marketing for your website/landing pages.
 * [User Testing Blog](https://www.usertesting.com/blog): Ideas for a user-friendly world.
+* [SeedTopic — Reddit Launch & Logged-Out Visibility Verification Guide](https://seedtopic.com/en/guides/reddit-post-visible-logged-in-hidden-logged-out): Practical breakdown of why Reddit launch posts disappear when viewed logged out and how to pre-check subreddit rules before driving landing-page traffic.
 
 ## Audio and podcasts
 
