@@ -129,6 +129,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Closeheat](http://closeheat.com): Visual editing for landing pages.
 * [Smart Forms](https://www.reachforce.com/marketsmarter): Automate data collection and enrich web forms with high-quality data in real-time.
 * [Users Think](http://usersthink.com): Get user feedback from real people. Learn what works and what doesn't in your landing page.
+* [Email Validation LLC](https://email-validation.org/): Catch mistyped or undeliverable addresses on landing-page forms before they are submitted ([setup guide for Unbounce, Instapage and Leadpages](https://email-validation.org/docs/guides/landing-pages/)).
 
 ## Blogs
 
