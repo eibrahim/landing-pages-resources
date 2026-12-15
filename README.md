@@ -129,6 +129,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Closeheat](http://closeheat.com): Visual editing for landing pages.
 * [Smart Forms](https://www.reachforce.com/marketsmarter): Automate data collection and enrich web forms with high-quality data in real-time.
 * [Users Think](http://usersthink.com): Get user feedback from real people. Learn what works and what doesn't in your landing page.
+* [Open Backlink Kit](https://github.com/Alexanderhe1212/open-backlink-kit): Free MIT open-source landing page SEO & GEO (AI search) 13-point auditor available as a zero-dependency CLI, local MCP server, and Chrome/Edge extension.
 
 ## Blogs
 
