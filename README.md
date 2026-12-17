@@ -125,6 +125,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Optimizely:](https://www.optimizely.com/&sa=D&ust=1507602582983000&usg=AFQjCNGpcPvalCPFkz4wBOs_T-m7AHTxnQ) Experiment on everything about your landing page.
 * [Visual Website Optimizer](https://vwo.com): A/B testing and conversion optimization platform.
 * [Convert](https://www.convert.com): A/B testing tools for landing pages and enterprises.
+* [SpokesX Video Hook & CTA A/B Matrix Planner](https://www.spokesx.com/tools/ai-video-hook-ab-test-matrix-planner): Free browser planner to structure Hook × Proof × CTA video A/B test variants, spoken word-count budgets, and pre-publish checks for landing pages and social campaigns without signup.
 * [Hello Bar](https://www.hellobar.com): A horizontal bar that appears on a page that helps convert more customers.
 * [Closeheat](http://closeheat.com): Visual editing for landing pages.
 * [Smart Forms](https://www.reachforce.com/marketsmarter): Automate data collection and enrich web forms with high-quality data in real-time.
