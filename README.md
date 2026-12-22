@@ -78,6 +78,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Mouseflow](https://mouseflow.com): See how users behave in your page.
 * [Session Cam](https://sessioncam.com): Record users in your page in real time to understand behavior and increase sales.
 * [AdCanary](https://adcanary.zybric.com): Check that a landing page still passes gclid and fires Google Tag Manager, GA4 and Meta Pixel tags after a deploy.
+* [SwipeHarbor Funnel Audit](https://swipeharbor.com/tools/funnel-audit): Free landing page funnel, HTTP redirect-chain, and ad-pixel stack auditor paired with 13-network competitive ad intelligence (AppLovin/Axon, Meta, NewsBreak, Native & Video).
 
 ## Landing Page Themes, Templates, and Plugins
 
