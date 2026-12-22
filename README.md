@@ -78,6 +78,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Mouseflow](https://mouseflow.com): See how users behave in your page.
 * [Session Cam](https://sessioncam.com): Record users in your page in real time to understand behavior and increase sales.
 * [AdCanary](https://adcanary.zybric.com): Check that a landing page still passes gclid and fires Google Tag Manager, GA4 and Meta Pixel tags after a deploy.
+* [Madae Studio Free Ad Math Calculators](https://hmadae.github.io/tools/): Fifteen free browser calculators for landing page optimization and post-click ad math, including an 18-check landing page CRO checker, break-even ROAS, ad test budget, UTM naming and a Meta vs GA4 attribution discrepancy checker.
 
 ## Landing Page Themes, Templates, and Plugins
 
