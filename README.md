@@ -148,6 +148,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Neil Patel Blog](https://neilpatel.com): Grow your website traffic.
 * [Copy Blogger](https://www.copyblogger.com): Powerful and effective content marketing for your website/landing pages.
 * [User Testing Blog](https://www.usertesting.com/blog): Ideas for a user-friendly world.
+* [Extra Hustles](https://extrahustles.com): Side-hustle and gig-income blog that ranks tools, apps, and ad spend by real break-even math.
 
 ## Audio and podcasts
 
