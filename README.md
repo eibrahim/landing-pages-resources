@@ -129,6 +129,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Closeheat](http://closeheat.com): Visual editing for landing pages.
 * [Smart Forms](https://www.reachforce.com/marketsmarter): Automate data collection and enrich web forms with high-quality data in real-time.
 * [Users Think](http://usersthink.com): Get user feedback from real people. Learn what works and what doesn't in your landing page.
+* [SCOUT by RENLAB](https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_lp_resources): Stress-test landing pages, pricing tables, and A/B headlines against skeptical US buyer panels in 15 seconds (web + Claude Code MCP; 700 free credits on signup).
 
 ## Blogs
 
