@@ -78,6 +78,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Mouseflow](https://mouseflow.com): See how users behave in your page.
 * [Session Cam](https://sessioncam.com): Record users in your page in real time to understand behavior and increase sales.
 * [AdCanary](https://adcanary.zybric.com): Check that a landing page still passes gclid and fires Google Tag Manager, GA4 and Meta Pixel tags after a deploy.
+* [WareRushAI](https://warerushai.com): Post-conversion e-commerce analytics with automated multi-carrier parcel tracking, uncollected-parcel alerts, and delivery funnel visibility.
 
 ## Landing Page Themes, Templates, and Plugins
 
