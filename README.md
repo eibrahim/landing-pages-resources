@@ -78,6 +78,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Mouseflow](https://mouseflow.com): See how users behave in your page.
 * [Session Cam](https://sessioncam.com): Record users in your page in real time to understand behavior and increase sales.
 * [AdCanary](https://adcanary.zybric.com): Check that a landing page still passes gclid and fires Google Tag Manager, GA4 and Meta Pixel tags after a deploy.
+* [Synter](https://synterai.com/mcp): Open-source (MIT) MCP server and zero-account CLI for auditing landing page CRO, tracking pixels (GTM, GA4, Google Ads, Meta, LinkedIn, Reddit, TikTok), UTM/click-IDs, and cross-channel ad performance.
 
 ## Landing Page Themes, Templates, and Plugins
 
