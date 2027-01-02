@@ -129,6 +129,7 @@ Do not submit private dashboards, credentials, customer data, or unpublished pag
 * [Closeheat](http://closeheat.com): Visual editing for landing pages.
 * [Smart Forms](https://www.reachforce.com/marketsmarter): Automate data collection and enrich web forms with high-quality data in real-time.
 * [Users Think](http://usersthink.com): Get user feedback from real people. Learn what works and what doesn't in your landing page.
+* [SteamPageAudit](https://steampageaudit.com/tools/steam-wishlist-deletions): Free Steam wishlist deletions calculator (survey median deletion rate ~7.75% of adds, deletions include purchases) plus a free store-page audit scoring capsule, short description, tags, trailer, and screenshots against 596 unreleased-game pages.
 
 ## Blogs
 
